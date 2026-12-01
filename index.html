@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockFlow – Gestão de estoque</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="menu">
+  <h1>StockFlow</h1>
+  <nav>
+    <button data-view="dashboard" class="ativo">Dashboard</button>
+    <button data-view="produtos">Produtos</button>
+    <button data-view="movimentacoes">Movimentações</button>
+  </nav>
+  <button id="reset" class="restaurar">Restaurar dados de demonstração</button>
+</aside>
+<main>
+  <section id="dashboard" class="view"></section>
+  <section id="produtos" class="view" hidden></section>
+  <section id="movimentacoes" class="view" hidden></section>
+</main>
+<div id="aviso" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
